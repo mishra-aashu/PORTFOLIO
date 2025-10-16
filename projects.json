@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "NGO Management System",
+    "description": "Complete web platform for Kind Heart's Sangam Foundation with donation tracking, volunteer management, and event coordination.",
+    "longDescription": "Developed a comprehensive management system for a Bihar-based NGO focusing on social awareness and community development. Features include donation tracking, volunteer registration, event management, progress reporting, and donor communication tools. Built with modern web technologies and optimized for local NGOs in India.",
+    "tech": ["JavaScript", "HTML5", "CSS3", "Node.js", "MongoDB", "Payment Gateway"],
+    "screenshot": "project1-screenshot.jpg",
+    "demo": "https://ngo-management-demo.com",
+    "repo": "https://github.com/aashutoshmishra/ngo-management",
+    "tags": ["Web", "JavaScript", "Full-Stack", "Social Impact"],
+    "year": "2024",
+    "featured": true,
+    "screenshots": [
+      "project1-screenshot.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Cinematic Portfolio Editor",
+    "description": "Video editing web application with cinematic effects, timeline editing, and social media export optimization.",
+    "longDescription": "Created a web-based video editing tool specifically designed for content creators and social media influencers. Features include drag-and-drop timeline editing, cinematic effects library, color grading tools, and direct export to multiple social media platforms. Perfect for creating engaging content for YouTube, Instagram, and TikTok.",
+    "tech": ["JavaScript", "WebGL", "FFmpeg", "Canvas API", "Media APIs"],
+    "screenshot": "project2-screenshot.jpg",
+    "demo": "https://cinematic-editor.com",
+    "repo": "https://github.com/aashutoshmishra/cinematic-editor",
+    "tags": ["Web", "JavaScript", "Video Editing", "Creative Tools"],
+    "year": "2024",
+    "featured": true,
+    "screenshots": [
+      "project2-screenshot.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Local Culture App",
+    "description": "Mobile app showcasing Bihar's rich cultural heritage with interactive stories and local artist features.",
+    "longDescription": "Developed a mobile application that preserves and promotes Bihar's cultural heritage through interactive storytelling. Features include virtual tours of historical sites, interviews with local artists, traditional recipe collections, and festival calendars. Built to bridge the gap between traditional culture and modern technology.",
+    "tech": ["React Native", "Node.js", "MongoDB", "Google Maps API", "Video Streaming"],
+    "screenshot": "project3-screenshot.jpg",
+    "demo": "https://bihar-culture.app",
+    "repo": "https://github.com/aashutoshmishra/bihar-culture",
+    "tags": ["Mobile", "React Native", "Cultural", "Social Impact"],
+    "year": "2023",
+    "featured": true,
+    "screenshots": [
+      "project3-screenshot.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Personal Portfolio Website",
+    "description": "Modern, cinematic portfolio showcasing development and editing work with smooth animations and responsive design.",
+    "longDescription": "Designed and developed a stunning portfolio website that showcases both technical development skills and creative video editing work. Features include smooth scrolling navigation, dark/light theme switching, project filtering, contact form integration, and optimized performance for all devices. Built with vanilla technologies for maximum compatibility.",
+    "tech": ["HTML5", "CSS3", "Vanilla JavaScript", "Responsive Design", "SEO"],
+    "screenshot": "project4-screenshot.jpg",
+    "demo": "https://aashutoshmishra.github.io",
+    "repo": "https://github.com/aashutoshmishra/portfolio",
+    "tags": ["Web", "HTML", "CSS", "JavaScript", "Portfolio"],
+    "year": "2024",
+    "featured": true,
+    "screenshots": [
+      "project4-screenshot.jpg"
+    ]
+  }
+]
